@@ -1,0 +1,52 @@
+Role Assignments
+Role 1: Data lead
+API extraction, rate-limit management, data normalization, and roster imputation.
+Role 2: Spatial Architecture Lead
+Discretizing 2D coordinate metrics and engineering the Convolutional Neural Network (CNN).
+Role 3: Temporal & Bayesian Lead
+Developing the LSTM/GRU architectures, implementing Natural-Parameter Networks (NPN), and optimizing the loss functions
+
+Weekly Task Breakdown
+Week 1 (March 17 – March 23):
+Role 1 (Data Lead):
+Query the nba_api to extract the exhaustive 79-year historical dataset spanning from 1946 to 2025.
+Implement cursor-based pagination and intelligent timeout delays to scrape data without triggering API server bans.
+Enforce the strict chronological data partition: 1946-2011 for training and 2011-2025 for validation.
+Role 2 (Spatial Lead):
+Utilize the /api/playershotchart endpoint to harvest the exact 2D coordinate locations of every historical field goal attempt.
+Begin formatting this spatial data by dividing the offensive half-court into a discretized 2D grid matrix.
+Role 3 (Temporal/Bayesian Lead):
+Establish the PyTorch baseline infrastructure to support Natural Parameter Networks (NPN) and Monte Carlo (MC) Dropout sequences.
+Draft the standard transition equations for the Long Short-Term Memory (LSTM) cells, including the Forget, Input, and Output gates.
+Week 2 (March 24 – March 30):
+Role 1 (Data Lead):
+Calculate and normalize advanced efficiency metrics like True Shooting Percentage (TS%), Player Efficiency Rating (PER), and RAPM.
+Integrate programmable injury reports to dynamically adjust active roster availability and redistribute player usage prior to tip-off.
+Role 2 (Spatial Lead):
+Construct the Convolutional Neural Network (CNN) designed specifically to process the high-density spatial matrices.
+Set up the convolutional operations to systematically compress the 2D coordinate grids into dense spatial embedding vectors.
+Apply Batch Normalization to the CNN layers to smooth the optimization landscape and accelerate convergence.
+Role 3 (Temporal/Bayesian Lead):
+Convert the deterministic LSTM foundations into a Natural Parameter Recurrent Network (NPRN).
+Model the learnable network weights and intermediate neuron activations as Gaussian probability distributions rather than scalar point values.
+Week 3 (March 31 – April 6):
+Role 1 (Data Lead):
+Engineer explicit "Era Embeddings" to classify specific NBA epochs (e.g., Pace-and-Space era) to immunize the model against decadal concept drift.
+Map physiological fatigue markers using schedule density, tracking back-to-back games and total miles traveled.
+Role 2 & 3 (Joint Task: Spatial & Temporal Leads):
+Build the feature fusion layer to concatenate the CNN's spatial embeddings with the NPRN's temporal hidden states.
+Pass the fused, high-dimensional vector through fully connected Gaussian NPN dense layers.
+Role 3 (Temporal/Bayesian Lead):
+Implement Log Loss (Cross-Entropy) as the primary objective function to heavily penalize overconfidence in the network.
+Set up the evaluation pipeline to continuously calculate the Brier Score to measure the mean squared difference between predicted and actual probabilities.
+Week 4 (April 7 – April 13):
+Role 1 (Data Lead):
+Oversee the strict, chronologically batched training runs over the massive 65-year split to ensure zero data leakage.
+Compare the final Bayesian model against established baselines like Random Forests and deterministic MLPs.
+Validate that the model effectively outputs both a team's percentage chance of winning and a specific, rigorous uncertainty metric.
+Role 2 (Spatial Lead):
+Evaluate the out-of-sample predictions against the 2011-2025 dataset.
+Calculate fundamental classification accuracy and compute the ROC-AUC scores.
+Role 3 (Temporal/Bayesian Lead):
+Execute hyperparameter optimization, running exhaustive grid searches to isolate the ideal sequence length, LSTM hidden units, and dropout rates.
+Measure the Expected Calibration Error (ECE) to verify the probabilities match empirical accuracies.

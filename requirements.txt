@@ -1,0 +1,8 @@
+nba_api
+nbainjuries
+numpy
+pandas
+pyarrow
+tqdm
+requests
+scikit-learn
